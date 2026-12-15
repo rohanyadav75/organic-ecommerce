@@ -23,7 +23,7 @@ const About = () => {
                         <h1 className='text-[30px] w-fit mt-3 md:mt-0 reltive txt-primary md:text-6xl color-third'>
                             {hero.stitle} <span className='color-fourth'>{hero.highlight}</span><br /> {hero.etitle}
                         </h1>
-                        <p className='w-fit md:txt-secondary md:w-100 color-third mb-5'>Small-batch, plant-powered soap bars crafted <br /> for gentle daily care and lasting lather.</p>
+                        <p className='w-fit md:txt-secondary md:w-100 color-third mb-5'>Small-batch rohan, plant-powered soap bars crafted <br /> for gentle daily care and lasting lather.</p>
                         <Button />
 
                     </div>
