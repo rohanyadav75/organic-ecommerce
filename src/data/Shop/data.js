@@ -4,7 +4,7 @@ const data = [
   // =========================
   // SINGLE INGREDIENT SOAPS
   // =========================
-
+  
   {
     id: 1,
     slug: "neem",

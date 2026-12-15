@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { useCart } from '../../context/CartContext'
 
 const Productcard = ({
+  showActions = true,
   id,
   skinType,
   description,
@@ -13,7 +14,7 @@ const Productcard = ({
   originalPrice,
   category,
   wishlist = [],
-  toggleWishlist = () => {},
+  toggleWishlist = () => { },
 }) => {
   const skinTypeText = Array.isArray(skinType) ? skinType.join(", ") : skinType;
   const isWishlisted = wishlist.some((item) => item.id === id);
@@ -41,22 +42,25 @@ const Productcard = ({
     <div className="mt-5 overflow-hidden text-3 shadow-sm ">
       <div className="relative">
         <img src={image} alt={name} className="block h-48 w-full object-cover" />
-        <button
-          type="button"
-          aria-label="Add to wishlist"
-          onClick={handleWishlistClick}
-          className="absolute right-2 top-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 shadow-md transition hover:scale-105"
-        >
-          <FiHeart className={`text-sm ${isWishlisted ? "fill-secondary text-secondary" : "text-secondary"}`} />
-        </button>
-        
+
+        {showActions && (
+          <button
+            type="button"
+            aria-label="Add to wishlist"
+            onClick={handleWishlistClick}
+            className="absolute right-2 top-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/90 shadow-md transition hover:scale-105"
+          >
+            <FiHeart className={`text-sm ${isWishlisted ? "fill-secondary text-secondary" : "text-secondary"}`} />
+          </button>
+        )}
+
         <button
           type="button"
           aria-label="Quick view"
           onClick={handleQuickView}
           className="absolute bottom-2 right-2 flex items-center gap-2 rounded-full bg-white/90 px-3 py-2 text-[10px] font-medium text-secondary shadow-md transition hover:bg-white"
         >
-          <FiEye  className="text-sm text-secondary" />
+          <FiEye className="text-sm text-secondary" />
           <span>Quick View</span>
         </button>
       </div>
@@ -78,10 +82,12 @@ const Productcard = ({
             <p className="text-[10px] text-gray-500 line-through">₹{originalPrice}</p>
           </div>
 
-          <button onClick={() => addToCart({ id, image, name, price, originalPrice, category })} className="flex items-center gap-2 rounded-full bg-secondary px-4 py-2 text-xs font-semibold text-white transition hover:opacity-90">
-            <FiShoppingCart className="text-sm" />
-            <span>Add to cart</span>
-          </button>
+          {showActions && (
+            <button onClick={() => addToCart({ id, image, name, price, originalPrice, category })} className="flex items-center gap-2 rounded-full bg-secondary px-4 py-2 text-xs font-semibold text-white transition hover:opacity-90">
+              <FiShoppingCart className="text-sm" />
+              <span>Add to cart</span>
+            </button>
+          )}
         </div>
       </div>
 

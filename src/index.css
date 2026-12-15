@@ -38,6 +38,11 @@
   @apply text-[12px]
 }
 
+/* body{
+  margin-top: 50px;
+} */
+
+
 /* SWIPER PAGINATION */
 .swiper-pagination-bullet {
   background: #164333 !important;

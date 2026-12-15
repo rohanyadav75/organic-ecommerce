@@ -12,7 +12,8 @@ import abt from './About-1.png'
 import abthero from './About-2.png'
 import home from './Home-1.png'
 import cta from './CTA.png'
+import shophome from './Shop-home.png'
 import contacthero from './Contacthero.png'
 
 
-export {aloeveraandturmeric, tulsiandmint, neemandturmeric, neemandalovera, neem, alovera, tulsi, mint, turmeric, contacthero, home, cta, abt, abthero };
+export {aloeveraandturmeric, tulsiandmint, neemandturmeric, neemandalovera, neem, alovera, tulsi, mint, turmeric, contacthero, home, cta, abt, abthero,shophome };

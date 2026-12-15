@@ -4,6 +4,7 @@ import Shopsearch from '../component/shop/shopsearch'
 import Categoryfilter from '../component/shop/categoryfilter'
 import products from '../data/Shop/data'
 import Pagination from '../component/shop/pagination'
+import Shophome from '../component/shop/shophome'
 import Productcard from '../component/common/Productcard'
 import { CiFilter } from "react-icons/ci";
 import { GoChevronRight } from "react-icons/go";
@@ -76,9 +77,8 @@ const Shop = ({ wishlist = [], toggleWishlist = () => { } }) => {
 
   return (
     <div>
-
+      <Shophome />
       <div className='relative gap-5 grid md:grid-cols-12 mt-20'>
-
         {/* Filter */}
         <div className=' md:col-span-3 hidden md:block  '>
           <div
@@ -99,7 +99,6 @@ const Shop = ({ wishlist = [], toggleWishlist = () => { } }) => {
 
           </div>
         </div>
-
 
         {/* Products */}
         <div className=" md:col-span-9 p-1 md:px-5">
@@ -156,8 +155,6 @@ const Shop = ({ wishlist = [], toggleWishlist = () => { } }) => {
             )}
           </div>
 
-
-
           <div className="gap-5 grid grid-cols-1.5 md:grid-cols-3 mt-0">
             {currentProducts.map((product) => (
               <Productcard {...product} wishlist={wishlist} toggleWishlist={toggleWishlist} />
@@ -172,9 +169,7 @@ const Shop = ({ wishlist = [], toggleWishlist = () => { } }) => {
             </div>
           </div>
         </div>
-
       </div>
-
     </div>
   )
 }
