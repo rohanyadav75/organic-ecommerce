@@ -14,6 +14,7 @@ import home from './Home-1.png'
 import cta from './CTA.png'
 import shophome from './Shop-home.png'
 import contacthero from './Contacthero.png'
+import logo from './Leelarajsoap.png'
 
 
-export {aloeveraandturmeric, tulsiandmint, neemandturmeric, neemandalovera, neem, alovera, tulsi, mint, turmeric, contacthero, home, cta, abt, abthero,shophome };
+export {logo,aloeveraandturmeric, tulsiandmint, neemandturmeric, neemandalovera, neem, alovera, tulsi, mint, turmeric, contacthero, home, cta, abt, abthero,shophome };

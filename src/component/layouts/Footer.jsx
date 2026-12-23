@@ -1,6 +1,6 @@
 import React from 'react'
 import './Footer.css'
-import { abt } from '../../assest/images/img'
+import { logo } from '../../assest/images/img'
 import { Link } from 'react-router-dom'
 import data from '../../data/Shop/data'
 import { GoChevronRight } from 'react-icons/go'
@@ -19,12 +19,8 @@ const Footer = () => {
         <ul className='color-third grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-10 py-10 md:px-10'>
 
           {/* Logo */}
-          <li className='text-3'>
-            <img src={abt} className='w-20' alt='Rohan Farm' />
-            <p className='md:txt-secondary'>
-              Naturally flavorful, clean, <br />
-              and full of vitamins for your family
-            </p>
+          <li className='text-3 pt-5'>
+            <img src={logo} className='h-auto w-40 object-cover' alt='Leelaraj' />
           </li>
 
           {/* Quick Link */}

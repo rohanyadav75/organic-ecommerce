@@ -13,8 +13,9 @@ import { PiEnvelopeSimpleThin } from "react-icons/pi";
 import Homeshop from '../home/Homeshop';
 import Mobileproduct from '../common/Mobileproduct';
 import Mobilecategory from '../common/Mobilecategory';
+import { logo } from '../../assest/images/img';
 
-const Header = ({ wishlistCount = 0, wishlist = [], toggleWishlist = () => {} }) => {
+const Header = ({ wishlistCount = 0, wishlist = [], toggleWishlist = () => { } }) => {
     const { cart } = useCart()
     const totalItems = cart.reduce((s, p) => s + (p.quantity || 0), 0)
     const [hammenu, setHammenu] = useState(false)
@@ -28,8 +29,8 @@ const Header = ({ wishlistCount = 0, wishlist = [], toggleWishlist = () => {} })
             <header className="site-header md:block hidden">
                 <div className="nav-container">
                     <Link to='/' className="logo">
-                        <span className="txt-primary">root</span>
-                        <span className="accent">&amp; ritual</span>
+                        <img src={logo} className='h-auto w-20 object-cover' alt='Leelaraj' />
+
                     </Link>
 
                     <div className="nav-links">
@@ -126,7 +127,7 @@ const Header = ({ wishlistCount = 0, wishlist = [], toggleWishlist = () => {} })
                                 </li>
                             </ul>
 
-                            <Mobilecategory onClose={() => setHammenu(false)}/>
+                            <Mobilecategory onClose={() => setHammenu(false)} />
                             <Mobileproduct onClose={() => setHammenu(false)} wishlist={wishlist} toggleWishlist={toggleWishlist} />
                         </div>
 
