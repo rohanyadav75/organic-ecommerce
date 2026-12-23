@@ -7,7 +7,7 @@ const {about} = homePage
 const Homeabout = () => {
     return (
         <>
-            <div className="bg-[rgba(67,170,92,0.12)]  md:px-20 md:py-10  grid grid-cols-1 p-5 mt-10 md:mt-10 md:grid-cols-3 items-center justify-center justify-items-center  md:gap-10 ">
+            <div className="bg-[rgba(67,170,92,0.12)]  md:px-20 md:py-10  grid grid-cols-1 p-5 mt-10 md:mt-15 md:grid-cols-3 items-center justify-center justify-items-center  md:gap-10 ">
                 <div>
                     <img className="relative rounded-lg object-cover object-[70%_0%] h-80 md:h-100 w-full" src={abt} alt="" />
                     <div className='hidden md:block absolute mt-[-118px] ml-[255px]  p-5 h-30 w-30 rounded-full bg-fourth '>

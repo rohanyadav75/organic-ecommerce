@@ -1,14 +1,22 @@
-.nav{
+.nav {
     margin-top: 10px;
-    font-size: 14px;
+    font-size: 15px;
     display: flex;
     flex-direction: column;
     gap: 0.125rem;
 }
 
 .footer-heading {
-    font-weight: 700;
+    font-weight: 500;
     display: inline-block;
     padding-bottom: 0.25rem;
-    border-bottom: 1px solid var(--color-fourth);
+    border-bottom: 1px solid var(--color-white);
+}
+
+.left-line {
+    border-left: 1px solid var(--color-white);
+    padding-left: 1rem;
+    padding: 20px;
+
+
 }

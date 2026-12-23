@@ -15,6 +15,13 @@ const maxPrice = Math.max(...products.map((product) => product.price))
 const Shop = ({ wishlist = [], toggleWishlist = () => { } }) => {
   const location = useLocation()
 
+  // Link of filter
+  useEffect(() => {
+    setIngredient(location.state?.ingredient || "All");
+    setSkintypes(location.state?.skinType || "All");
+
+  }, [location.state])
+
   // Search
   const [search, setSearch] = useState("")
 
@@ -26,14 +33,6 @@ const Shop = ({ wishlist = [], toggleWishlist = () => { } }) => {
 
   // Filter For Mobile
   const [filter, setFilter] = useState(false)
-
-  useEffect(() => {
-    if (location.state?.ingredient) {
-      setIngredient(location.state.ingredient)
-    } else {
-      setIngredient("All")
-    }
-  }, [location.state])
 
   // Skintype
   const [skintypes, setSkintypes] = useState("All")

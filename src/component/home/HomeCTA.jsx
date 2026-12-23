@@ -8,7 +8,7 @@ const { contact } = homePage
 const HomeCTA = () => {
     return (
         <div>
-            <div className='home-cta object-cover content-center h-75 md:mt-10 md:h-100' style={{ backgroundImage: `url(${cta})` }}>
+            <div className='home-cta object-cover content-center h-75 md:mt-15 md:h-100' style={{ backgroundImage: `url(${cta})` }}>
                 <div className='p-5 md:p-20 grid justify-items-end items-center  '>
                     <div className='txt-primary space-y-3 '>
                         <h1 className='font-bold text-[30px] md:text-5xl  md:mt-5 leading-tight text-third'>{contact.title}</h1>

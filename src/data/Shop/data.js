@@ -31,9 +31,7 @@ const data = [
       "Neem Grove is a simple herbal soap inspired by the fresh and earthy character of neem. It is designed for people who enjoy clean, natural skincare rituals and simple ingredient-focused products.",
 
     ingredients: [
-      "Neem",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Neem"
     ],
 
     mainIngredient: "Neem",
@@ -105,9 +103,7 @@ const data = [
       "Aloe Morning is inspired by the fresh and calming character of aloe vera. This soap brings a light and refreshing feel to your everyday skincare routine and works beautifully as part of a simple self-care ritual.",
 
     ingredients: [
-      "Aloe Vera",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Aloe Vera"
     ],
 
     mainIngredient: "Aloe Vera",
@@ -179,9 +175,7 @@ const data = [
       "Tulsi Calm brings the fresh and leafy character of tulsi into your everyday skincare ritual. It is designed for people who enjoy simple botanical ingredients and a clean, balanced bathing experience.",
 
     ingredients: [
-      "Tulsi",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Tulsi"
     ],
 
     mainIngredient: "Tulsi",
@@ -253,9 +247,7 @@ const data = [
       "Mint Fresh brings a clean and refreshing feeling to your everyday bathing ritual. Inspired by the crisp character of mint, this soap is perfect for people who enjoy a fresh and energizing skincare experience.",
 
     ingredients: [
-      "Mint",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Mint"
     ],
 
     mainIngredient: "Mint",
@@ -327,9 +319,7 @@ const data = [
       "Golden Turmeric brings warmth and a rich botanical character to your everyday skincare ritual. Inspired by traditional self-care practices, this bar has an earthy and comforting personality.",
 
     ingredients: [
-      "Turmeric",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Turmeric"
     ],
 
     mainIngredient: "Turmeric",
@@ -409,9 +399,7 @@ const data = [
 
     ingredients: [
       "Neem",
-      "Aloe Vera",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Aloe Vera"
     ],
 
     mainIngredient: "Neem + Aloe Vera",
@@ -487,9 +475,7 @@ const data = [
 
     ingredients: [
       "Neem",
-      "Turmeric",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Turmeric"
     ],
 
     mainIngredient: "Neem + Turmeric",
@@ -565,9 +551,7 @@ const data = [
 
     ingredients: [
       "Aloe Vera",
-      "Turmeric",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Turmeric"
     ],
 
     mainIngredient: "Aloe Vera + Turmeric",
@@ -643,9 +627,7 @@ const data = [
 
     ingredients: [
       "Tulsi",
-      "Mint",
-      "Natural Oils",
-      "Plant-Based Ingredients"
+      "Mint"
     ],
 
     mainIngredient: "Tulsi + Mint",

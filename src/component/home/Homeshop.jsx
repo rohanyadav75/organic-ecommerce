@@ -21,7 +21,7 @@ import Productcard from '../common/Productcard'
 const Homeshop = ({ wishlist = [], toggleWishlist = () => {} }) => {
     return (
         <div>
-            <div className='grid grid-cols-2 p-1 justify-items-start gap-0 mt-5 md:grid-cols-2 items-center md:justify-items-center md:gap-30 md:mt-20'>
+            <div className='grid grid-cols-2 p-1 justify-items-start gap-0 mt-5 md:grid-cols-2 items-center md:justify-items-center md:gap-30 md:mt-10'>
                 <div className='p-1 md:p-0 txt-primary text-secondary '>
                     <p className='uppercase text-3'>Our Value</p>
                     <h1 className='leading-none mt-2 text-[18px]  font-semibold md:font-bold md:text-5xl  md:mt-0 md:leading-tight'>The way we work.</h1>
@@ -33,7 +33,7 @@ const Homeshop = ({ wishlist = [], toggleWishlist = () => {} }) => {
 
             {/* SWIPER SLIDER */}
 
-            <div className='relative p-5 md:p-0 mt-10 md:mt-20 max-w-6xl mx-auto'>
+            <div className='relative p-5 md:p-0 mt-10 md:mt-5 max-w-6xl mx-auto'>
                 <Swiper
                     modules={[Navigation, Pagination, Scrollbar, Autoplay]}
                     pagination={{
