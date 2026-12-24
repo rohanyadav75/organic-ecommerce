@@ -7,6 +7,7 @@ import Homeshop from '../component/home/Homeshop';
 import Footer from '../component/layouts/Footer';
 import Homestats from '../component/home/Homestats';
 import HomeCTA from '../component/home/HomeCTA';
+import Homeemail from '../component/home/Homeemail';
 
 const Home = ({ wishlist = [], toggleWishlist = () => {} }) => {
 
@@ -28,6 +29,7 @@ const Home = ({ wishlist = [], toggleWishlist = () => {} }) => {
       <Homestats />
       <Homeshop wishlist={wishlist} toggleWishlist={toggleWishlist} />
       <HomeCTA />
+      <Homeemail/>
 
 
     </>

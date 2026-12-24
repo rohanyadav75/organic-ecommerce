@@ -6,7 +6,7 @@ import { MdOutlineEmail, MdOutlinePhoneInTalk, MdOutlineWatchLater } from 'react
 const Contactform = () => {
     return (
         <div>
-            <div className='grid grid-cols-1 md:grid-cols-2  items-start justify-items-center mt-10'>
+            <div className='grid grid-cols-1 md:grid-cols-2  items-start justify-items-center mb-10 mt-10'>
                 {/* Send Message */}
                 <div className='p-5 md:rounded-2xl md:p-10 bg-primary/12'>
                     <h1 className='text-secondary font-bold text-[22px] txt-primary'>Send us a message</h1>
@@ -42,7 +42,7 @@ const Contactform = () => {
                             </h1>
 
                             <p className="text-gray-600 text-3 mt-1">
-                                Jaunpur, Uttar Pradesh, India
+                                Mumabi, Maharastra, India
                             </p>
                         </div>
                     </div>

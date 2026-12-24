@@ -13,7 +13,7 @@ const Footer = () => {
 
   return (
     <>
-      <div className='md:mt-10 w-full bg-secondary'>
+      <div className='md: w-full bg-secondary'>
 
         {/* Footer Grid */}
         <ul className='color-third grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-10 py-10 md:px-10'>

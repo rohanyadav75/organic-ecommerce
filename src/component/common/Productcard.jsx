@@ -67,16 +67,16 @@ const Productcard = ({
 
       <div className="grid items-center truncate justify-evenl p-2 gap-2">
         <p className="w-fit rounded-2xl bg-primary/12 p-1.5 text-[10px] font-medium">{category}</p>
+        <div className="flex justify-between">
         <h1 className="text-3 font-bold text-secondary">{name}</h1>
-        {/* <p>{description}</p> */}
-
-        <div className="border-t border-gray-200 pt-2">
-          <p>
+        <span className="text-secondary">|</span>
+        <p>
             <span className="font-bold text-secondary">Skin type :</span> {skinTypeText}
           </p>
+
         </div>
 
-        <div className="mt-2 flex items-center justify-between gap-3 txt-primary">
+        <div className="border-t border-gray-200 pt-2 flex items-center justify-between gap-3 txt-primary">
           <div className="flex items-center gap-x-5">
             <p className="font-bold text-3 text-secondary">₹{price}</p>
             <p className="text-[10px] text-gray-500 line-through">₹{originalPrice}</p>

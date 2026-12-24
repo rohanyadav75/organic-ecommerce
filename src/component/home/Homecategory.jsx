@@ -10,12 +10,13 @@ const Homecategory = ({ mobileOnly = false }) => {
         <div>
 
             {!mobileOnly && (
-                <div className="hidden md:grid p-2 grid-cols-5 justify-items-center shadow-md">
+                <div className="hidden mt-2 md:mt-0 md:grid p-2 grid-cols-5 justify-end shadow-md">
                     {category.map(item => (
                         <Link
                             key={item.id}
                             to="/shop"
                             state={{ ingredient: item.name }}
+                            className='border-l border-secondary  first:border-l-0'
                         >
                             <Categorycard image={item.image} name={item.name} />
                         </Link>

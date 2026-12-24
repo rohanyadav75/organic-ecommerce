@@ -1,10 +1,22 @@
-import { aloeveraandturmeric, alovera, contacthero, mint, neem, neemandalovera, neemandturmeric, tulsi, tulsiandmint, turmeric } from "../../assest/images/img";
+
+import {
+  aloeveraandturmeric,
+  alovera,
+  contacthero,
+  mint,
+  neem,
+  neemandalovera,
+  neemandturmeric,
+  tulsi,
+  tulsiandmint,
+  turmeric
+} from "../../assest/images/img";
 
 const data = [
   // =========================
   // SINGLE INGREDIENT SOAPS
   // =========================
-  
+
   {
     id: 1,
     slug: "neem",
@@ -14,7 +26,6 @@ const data = [
     originalPrice: 299,
 
     category: "Single Ingredient",
-
     filterIngredients: ["Neem"],
 
     productType: "Herbal Soap",
@@ -30,17 +41,10 @@ const data = [
     fullDescription:
       "Neem Grove is a simple herbal soap inspired by the fresh and earthy character of neem. It is designed for people who enjoy clean, natural skincare rituals and simple ingredient-focused products.",
 
-    ingredients: [
-      "Neem"
-    ],
-
+    ingredients: ["Neem"],
     mainIngredient: "Neem",
 
-    skinType: [
-      "Oily",
-      "Combination",
-      "Normal"
-    ],
+    skinType: "Oily",
 
     benefits: [
       "Purifying",
@@ -54,17 +58,9 @@ const data = [
     idealFor: "Daily cleansing",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "neem",
-      "herbal",
-      "fresh"
-    ],
+    tags: ["neem", "herbal", "fresh"],
 
     inStock: true,
     stock: 80,
@@ -74,19 +70,17 @@ const data = [
     newArrival: false,
 
     date: "2026-09-06"
-
-
   },
 
   {
     id: 2,
     slug: "aloe-vera",
     name: "Aloe Vera",
+
     price: 249,
     originalPrice: 299,
 
     category: "Single Ingredient",
-
     filterIngredients: ["Aloe Vera"],
 
     productType: "Botanical Soap",
@@ -102,17 +96,10 @@ const data = [
     fullDescription:
       "Aloe Morning is inspired by the fresh and calming character of aloe vera. This soap brings a light and refreshing feel to your everyday skincare routine and works beautifully as part of a simple self-care ritual.",
 
-    ingredients: [
-      "Aloe Vera"
-    ],
-
+    ingredients: ["Aloe Vera"],
     mainIngredient: "Aloe Vera",
 
-    skinType: [
-      "Dry",
-      "Sensitive",
-      "Normal"
-    ],
+    skinType: "Dry",
 
     benefits: [
       "Refreshing",
@@ -126,17 +113,9 @@ const data = [
     idealFor: "Gentle daily care",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "aloe",
-      "fresh",
-      "gentle"
-    ],
+    tags: ["aloe", "fresh", "gentle"],
 
     inStock: true,
     stock: 95,
@@ -146,19 +125,17 @@ const data = [
     newArrival: true,
 
     date: "2026-09-06"
-
-
   },
 
   {
     id: 3,
     slug: "tulsi",
     name: "Tulsi",
+
     price: 259,
     originalPrice: 319,
 
     category: "Single Ingredient",
-
     filterIngredients: ["Tulsi"],
 
     productType: "Herbal Soap",
@@ -174,17 +151,10 @@ const data = [
     fullDescription:
       "Tulsi Calm brings the fresh and leafy character of tulsi into your everyday skincare ritual. It is designed for people who enjoy simple botanical ingredients and a clean, balanced bathing experience.",
 
-    ingredients: [
-      "Tulsi"
-    ],
-
+    ingredients: ["Tulsi"],
     mainIngredient: "Tulsi",
 
-    skinType: [
-      "Normal",
-      "Oily",
-      "Combination"
-    ],
+    skinType: "Oily",
 
     benefits: [
       "Refreshing",
@@ -198,17 +168,9 @@ const data = [
     idealFor: "Daily herbal care",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "tulsi",
-      "herbal",
-      "calm"
-    ],
+    tags: ["tulsi", "herbal", "calm"],
 
     inStock: true,
     stock: 84,
@@ -218,7 +180,6 @@ const data = [
     newArrival: false,
 
     date: "2026-09-06"
-
   },
 
   {
@@ -230,7 +191,6 @@ const data = [
     originalPrice: 289,
 
     category: "Single Ingredient",
-
     filterIngredients: ["Mint"],
 
     productType: "Herbal Soap",
@@ -246,17 +206,10 @@ const data = [
     fullDescription:
       "Mint Fresh brings a clean and refreshing feeling to your everyday bathing ritual. Inspired by the crisp character of mint, this soap is perfect for people who enjoy a fresh and energizing skincare experience.",
 
-    ingredients: [
-      "Mint"
-    ],
-
+    ingredients: ["Mint"],
     mainIngredient: "Mint",
 
-    skinType: [
-      "Oily",
-      "Combination",
-      "Normal"
-    ],
+    skinType: "Oily",
 
     benefits: [
       "Refreshing",
@@ -270,17 +223,9 @@ const data = [
     idealFor: "Refreshing daily care",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "mint",
-      "fresh",
-      "cool"
-    ],
+    tags: ["mint", "fresh", "cool"],
 
     inStock: true,
     stock: 76,
@@ -290,19 +235,17 @@ const data = [
     newArrival: true,
 
     date: "2026-09-06"
-
-
   },
 
   {
     id: 5,
     slug: "golden-turmeric",
     name: "Golden Turmeric",
+
     price: 269,
     originalPrice: 329,
 
     category: "Single Ingredient",
-
     filterIngredients: ["Turmeric"],
 
     productType: "Botanical Soap",
@@ -318,17 +261,10 @@ const data = [
     fullDescription:
       "Golden Turmeric brings warmth and a rich botanical character to your everyday skincare ritual. Inspired by traditional self-care practices, this bar has an earthy and comforting personality.",
 
-    ingredients: [
-      "Turmeric"
-    ],
-
+    ingredients: ["Turmeric"],
     mainIngredient: "Turmeric",
 
-    skinType: [
-      "Normal",
-      "Combination",
-      "Dry"
-    ],
+    skinType: "Normal",
 
     benefits: [
       "Brightening",
@@ -342,17 +278,9 @@ const data = [
     idealFor: "Traditional skincare rituals",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "turmeric",
-      "golden",
-      "warm"
-    ],
+    tags: ["turmeric", "golden", "warm"],
 
     inStock: true,
     stock: 78,
@@ -362,8 +290,6 @@ const data = [
     newArrival: false,
 
     date: "2026-09-06"
-
-
   },
 
   // =========================
@@ -374,15 +300,12 @@ const data = [
     id: 6,
     slug: "neem-and-aloe-vera",
     name: "Neem + Aloe Vera",
+
     price: 279,
     originalPrice: 349,
 
     category: "Multiple Ingredient",
-
-    filterIngredients: [
-      "Neem",
-      "Aloe Vera"
-    ],
+    filterIngredients: ["Neem", "Aloe Vera"],
 
     productType: "Mixed Ingredient Soap",
 
@@ -397,18 +320,10 @@ const data = [
     fullDescription:
       "Neem & Aloe Balance brings together two popular botanical ingredients in one simple soap. Neem adds an earthy herbal character while aloe vera brings a fresh and light feel to your daily skincare routine.",
 
-    ingredients: [
-      "Neem",
-      "Aloe Vera"
-    ],
-
+    ingredients: ["Neem", "Aloe Vera"],
     mainIngredient: "Neem + Aloe Vera",
 
-    skinType: [
-      "Oily",
-      "Combination",
-      "Normal"
-    ],
+    skinType: "Combination",
 
     benefits: [
       "Purifying",
@@ -422,17 +337,9 @@ const data = [
     idealFor: "Balanced daily care",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "neem",
-      "aloe",
-      "multiple-ingredient"
-    ],
+    tags: ["neem", "aloe", "multiple-ingredient"],
 
     inStock: true,
     stock: 68,
@@ -442,23 +349,18 @@ const data = [
     newArrival: false,
 
     date: "2026-09-06"
-
-
   },
 
   {
     id: 7,
     slug: "neem-turmeric-ritual",
     name: "Neem + Turmeric",
+
     price: 289,
     originalPrice: 359,
 
     category: "Multiple Ingredient",
-
-    filterIngredients: [
-      "Neem",
-      "Turmeric"
-    ],
+    filterIngredients: ["Neem", "Turmeric"],
 
     productType: "Mixed Ingredient Soap",
 
@@ -473,18 +375,10 @@ const data = [
     fullDescription:
       "Neem & Turmeric Ritual combines the earthy character of neem with the warm golden personality of turmeric. The result is a botanical soap created for people who enjoy traditional ingredients and simple natural skincare rituals.",
 
-    ingredients: [
-      "Neem",
-      "Turmeric"
-    ],
-
+    ingredients: ["Neem", "Turmeric"],
     mainIngredient: "Neem + Turmeric",
 
-    skinType: [
-      "Oily",
-      "Combination",
-      "Normal"
-    ],
+    skinType: "Oily",
 
     benefits: [
       "Purifying",
@@ -498,17 +392,9 @@ const data = [
     idealFor: "Traditional daily care",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "neem",
-      "turmeric",
-      "traditional"
-    ],
+    tags: ["neem", "turmeric", "traditional"],
 
     inStock: true,
     stock: 72,
@@ -518,7 +404,6 @@ const data = [
     newArrival: false,
 
     date: "2026-09-06"
-
   },
 
   {
@@ -530,11 +415,7 @@ const data = [
     originalPrice: 349,
 
     category: "Multiple Ingredient",
-
-    filterIngredients: [
-      "Aloe Vera",
-      "Turmeric"
-    ],
+    filterIngredients: ["Aloe Vera", "Turmeric"],
 
     productType: "Mixed Ingredient Soap",
 
@@ -549,18 +430,10 @@ const data = [
     fullDescription:
       "Aloe & Turmeric Glow brings together the fresh character of aloe vera and the warm, earthy feel of turmeric. This combination creates a balanced soap with a bright and refreshing botanical personality.",
 
-    ingredients: [
-      "Aloe Vera",
-      "Turmeric"
-    ],
-
+    ingredients: ["Aloe Vera", "Turmeric"],
     mainIngredient: "Aloe Vera + Turmeric",
 
-    skinType: [
-      "Dry",
-      "Normal",
-      "Combination"
-    ],
+    skinType: "Normal",
 
     benefits: [
       "Refreshing",
@@ -574,17 +447,9 @@ const data = [
     idealFor: "Everyday skincare rituals",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "aloe",
-      "turmeric",
-      "glow"
-    ],
+    tags: ["aloe", "turmeric", "glow"],
 
     inStock: true,
     stock: 74,
@@ -594,7 +459,6 @@ const data = [
     newArrival: true,
 
     date: "2026-09-06"
-
   },
 
   {
@@ -606,11 +470,7 @@ const data = [
     originalPrice: 329,
 
     category: "Multiple Ingredient",
-
-    filterIngredients: [
-      "Tulsi",
-      "Mint"
-    ],
+    filterIngredients: ["Tulsi", "Mint"],
 
     productType: "Mixed Ingredient Soap",
 
@@ -625,18 +485,10 @@ const data = [
     fullDescription:
       "Tulsi & Mint Freshness combines two fresh botanical ingredients for a clean and refreshing skincare ritual. The leafy character of tulsi works beautifully with the crisp freshness of mint.",
 
-    ingredients: [
-      "Tulsi",
-      "Mint"
-    ],
-
+    ingredients: ["Tulsi", "Mint"],
     mainIngredient: "Tulsi + Mint",
 
-    skinType: [
-      "Oily",
-      "Combination",
-      "Normal"
-    ],
+    skinType: "Oily",
 
     benefits: [
       "Refreshing",
@@ -650,17 +502,9 @@ const data = [
     idealFor: "Fresh daily cleansing",
     weight: "100g",
 
-    sizes: [
-      "50g",
-      "100g",
-      "120g"
-    ],
+    sizes: ["50g", "100g", "120g"],
 
-    tags: [
-      "tulsi",
-      "mint",
-      "fresh"
-    ],
+    tags: ["tulsi", "mint", "fresh"],
 
     inStock: true,
     stock: 81,
@@ -670,7 +514,6 @@ const data = [
     newArrival: true,
 
     date: "2026-09-06"
-
   }
 ];
 

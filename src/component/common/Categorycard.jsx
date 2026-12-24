@@ -8,7 +8,7 @@ const Categorycard = ({ image, name, variant = "home" }) => {
         <>
             {/* FOR DESKTOP - HOME */}
             {variant === "home" && (
-                <div className='hidden md:flex flex-col items-center'>
+                <div className='hidden md:flex flex-col  items-center'>
                     <img
                         className='catimg border-3 border-primary/30 p-1 transition-all hover:border-fourth hover:scale-105'
                         src={image}

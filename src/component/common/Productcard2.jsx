@@ -4,7 +4,7 @@ import { img } from 'motion/react-client'
 const Productcard2 = () => {
     return (
         <>
-            <div className="grid md:grid-cols-4 mx-auto md:mt-10 w-6xl gap-10 ">
+            <div className="grid md:grid-cols-4 mx-auto md:mt-10 w-6xl gap-10 mb-10 ">
                 {data.slice(1, 5).map((item) => (
                     <>
                         <div className='relative '>

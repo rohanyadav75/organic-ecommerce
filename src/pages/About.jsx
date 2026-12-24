@@ -1,7 +1,6 @@
 import React from 'react'
 import { abt, abthero } from '../assest/images/img'
 import Button from '../component/common/Button'
-import about from '../data/Home/shop'
 import Aboutcard from '../component/common/Aboutcard'
 import Buttonsec from '../component/common/Buttonsec'
 import aboutContent from '../data/About/data'
@@ -145,26 +144,7 @@ const About = () => {
                     <Buttonsec />
                 </div>
             </div>
-
-            {/* <div className='grid p-5 gap-5 md:grid-cols-3 items-center md:gap-20 md:px-20 '>
-
-                {about.slice(1, 4).map((data) => (
-                    <div>
-                        <Aboutcard image={data.image} />
-                        <div className='txt-primary mt-5  '>
-                            <p className='font-bold text-secondary text-3'>{data.title}</p>
-                            <p>{data.description}</p>
-                        </div>
-
-
-                    </div>
-
-
-                ))}
-
-            </div> */}
-
-            <Productcard2 className=''/>
+            <Productcard2 />
 
 
         </>
