@@ -17,21 +17,24 @@ import Productcard from '../common/Productcard'
 
 
 
-const Homeshop = ({ wishlist = [], toggleWishlist = () => {} }) => {
+const Homeshop = ({ wishlist = [], toggleWishlist = () => { } }) => {
     return (
         <div>
-            <div className='grid grid-cols-2 p-1 justify-items-start gap-0 mt-5 md:grid-cols-2 items-center md:justify-items-center md:gap-30 md:mt-10'>
-                <div className='p-1 md:p-0 txt-primary text-secondary '>
-                    <h1 className='leading-none mt-2 sm:text-[18px]  font-semibold md:font-bold md:text-[30px]  md:mt-0 md:leading-tight'>Explore Our Shop</h1>
-                </div>
-                <div className='px-0 mt-5 md:mt-0 text-2 txt-secondary  md:px-30'>
+            <div className='grid grid-cols-2 p-3 items-center mt-5 md:grid-cols-2 md:justify-center md:mt-10 md:px-30'>
+
+                <h1 className='leading-none p-1 md:p-0 txt-primary text-secondary text-[22px] font-semibold md:font-bold md:text-[30px] md:leading-tight'>
+                    Explore Collections
+                </h1>
+
+                <div className='text-2 txt-secondary justify-self-end'>
                     <Button />
                 </div>
+
             </div>
 
             {/* SWIPER SLIDER */}
 
-            <div className='relative p-5 md:p-0 mt-10 md:mt-5 max-w-6xl mx-auto'>
+            <div className='relative p-5 md:p-0 mt-0 md:mt-5 max-w-6xl mx-auto'>
                 <Swiper
                     modules={[Navigation, Pagination, Scrollbar, Autoplay]}
                     pagination={{
@@ -45,7 +48,7 @@ const Homeshop = ({ wishlist = [], toggleWishlist = () => {} }) => {
                         nextEl: '.custom-next',
                         prevEl: '.custom-prev',
                     }}
-                    autoplay={{ delay:3000, disableOnInteraction: true }}
+                    autoplay={{ delay: 3000, disableOnInteraction: true }}
                     breakpoints={{
                         0: {
                             slidesPerView: 1,
@@ -58,7 +61,7 @@ const Homeshop = ({ wishlist = [], toggleWishlist = () => {} }) => {
                             spaceBetween: 30,
                         },
                     }}
-                    >
+                >
 
                     {shop.map((data) => (
                         <SwiperSlide key={data.id}>

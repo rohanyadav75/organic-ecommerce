@@ -5,7 +5,7 @@ import { homeemail } from '../../assest/images/img'
 const Homeemail = () => {
     return (
         <section
-            className="bg-cover bg-fixed  bg-[position:center_85%] bg-no-repeat px-5 py-8 md:py-10"
+            className="bg-cover md:bg-fixed bg-[position:center_105%] md:bg-[position:center_85%] bg-no-repeat px-5 py-8 md:py-10"
             style={{ backgroundImage: `url(${homeemail})` }}
         >
             <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">

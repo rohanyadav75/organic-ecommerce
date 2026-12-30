@@ -24,7 +24,7 @@ const Homecategory = ({ mobileOnly = false }) => {
                 </div>
             )}
 
-            <div className={`${mobileOnly ? 'grid' : 'grid md:hidden'} grid-cols-3 gap-y-3`}>
+            <div className={`${mobileOnly ? 'grid' : 'grid md:hidden'} mt-5 grid-cols-3 gap-y-3`}>
                 {category.map(item => (
                     <Link
                         key={item.id}
