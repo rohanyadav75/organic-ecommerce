@@ -5,6 +5,7 @@ import Aboutcard from '../component/common/Aboutcard'
 import Buttonsec from '../component/common/Buttonsec'
 import aboutContent from '../data/About/data'
 import Productcard2 from '../component/common/Productcard2'
+import { Link } from 'react-router-dom'
 
 const { hero, story, mission, values, impact, journal, blog } = aboutContent
 
@@ -23,7 +24,10 @@ const About = () => {
                             {hero.stitle} <span className='color-fourth'>{hero.highlight}</span><br /> {hero.etitle}
                         </h1>
                         <p className='w-fit md:txt-secondary md:w-100 color-third mb-5'>Small-batch , plant-powered soap bars crafted <br /> for gentle daily care and lasting lather.</p>
-                        <Button />
+                        <Link to='/shop' className='' >
+                            <Button />
+
+                        </Link>
 
                     </div>
 
@@ -48,7 +52,7 @@ const About = () => {
                 <div className='col-span-4'>
                     <img className='h-80 rounded-2xl w-full md:rounded-2xl md:h-120 object-cover hover:scale-95 shadow-2xl  transition-transform ' src={abt} alt="" />
                 </div>
-                <div className='  p-10 w-full rounded-2xl mt-5 col-span-3 grid md:content-end bg-primary/12  md:p-10 md:mt-0'>
+                <div className='p-10 w-full rounded-2xl mt-5 col-span-4 md:col-span-3 grid md:content-end bg-primary/12  md:p-10 md:mt-0'>
 
                     <h1 className='text-5xl txt-primary font-bold color-secondary'>{story.statValue}</h1>
                     <p className='mt-3 txt-secondary color-secondary'>{story.statLabel}</p>
@@ -65,7 +69,7 @@ const About = () => {
                     <h1 className='text-[30px] md:text-4xl mt-5 leading-tight'>{mission.title}</h1>
                 </div>
                 <div className='text-2 txt-secondary'>
-                    <p className='pt-2 text-[rgba(22,67,51,0.4)] mb-5 font-medium color-secondary'>{mission.description}
+                    <p className='pt-2 text-black/90 mb-5 font-medium '>{mission.description}
                     </p>
                     <Buttonsec />
                 </div>
@@ -74,23 +78,23 @@ const About = () => {
 
             {/* ------------ OUR VALUE ------------ */}
 
-            <div className='grid grid-cols-1 px-8 mt-15 md:grid-cols-2 items-center gap-30 md:justify-items-center md:mt-20 '>
+            <div className='grid grid-cols-1 px-8 mt-15 md:grid-cols-2 items-center gap-30 md:justify-items-center md:mt-10 '>
                 <div className='txt-primary text-secondary '>
                     <p className='uppercase text-3'>Our Value</p>
                     <h1 className='text-[30px] mt-2 md:text-5xl leading-tight'>The way we work.</h1>
                 </div>
                 <div className=' hidden md:block text-2 txt-secondary  '>
-                    <p className='text-[rgba(22,67,51,0.7)]  '>{values.description}
+                    <p className='text-black/90 '>{values.description}
                     </p>
                 </div>
             </div>
 
-            <div className='grid grid-cols-1 mt-5 border-t-0 md:grid-cols-3 md:content-start md:border-t border-[rgba(22,67,51,0.1)] md:mt-20 ' >
+            <div className='grid grid-cols-1 mt-5 border-t-0 md:grid-cols-3 md:content-start md:border-t border-[rgba(22,67,51,0.1)] md:mt-10 ' >
                 {values.items.map((item) => (
                     <div className=' flex p-10 gap-5 border-1 md:grid md:border-0 md:border-r-1 border-[rgba(22,67,51,0.1)]'>
-                        <p className='font-bold md:font-normal text-secondary'>{item.number}</p>
+                        <p className='font-bold md:font-normal text-black/90'>{item.number}</p>
                         <h1 className='mt-0 text-[15px] font-bold md:mt-25 md:text-[30px] txt-primary text-secondary md:font-medium'>{item.title}</h1>
-                        <p className='text-secondary hidden md:block'>{item.text}</p>
+                        <p className='text-black/90 hidden md:block'>{item.text}</p>
                     </div>
                 ))}
 
@@ -99,7 +103,7 @@ const About = () => {
             {/* ------------ Our Impact ------------ */}
 
 
-            <div className='grid p-5 md:grid-cols-2 md:p-20 text-third  items-center justify-items-center  mt-20 bg-primary/12'>
+            <div className='grid p-5 md:grid-cols-2 md:p-20 text-third  items-center justify-items-center  mt-10 bg-primary/12'>
                 <div className='txt-primary  '>
                     <p className='uppercase text-3 font-bold  max-w-fit p-1 text-secondary'>{impact.eyebrow}</p>
                     <h1 className=' text-3xl md:text-5xl mt-5 text-secondary leading-tight'>{impact.title}</h1>
@@ -107,24 +111,24 @@ const About = () => {
 
                 <div className=' md:text-2 txt-primary text-secondary '>
                     <div className='mt-5 grid grid-cols-2 gap-10 justify-center items-center md:grid-cols-2 md:gap-50'>
-                        <div className='border-r-1 md:border-r-0 md:border-l-2 border-fourth p-2'>
+                        <div className='border-r-1 md:border-r-0 md:border-l-2 border-secondary p-2'>
                             <h1 className='text font-bold'>24K</h1>
                             <p className='text-3'>trees supported</p>
                         </div>
 
-                        <div className=' md:border-l-2 border-fourth p-2'>
+                        <div className=' md:border-l-2 border-secondary p-2'>
                             <h1 className='text font-bold'>38</h1>
                             <p className='text-3'>Maker Partner</p>
                         </div>
                     </div>
 
                     <div className='border-t-1  md:border-t-0 md:mt-5 grid grid-cols-2 gap-10  items-center justify-center md:grid-cols-2 md:gap-50'>
-                        <div className='border-r-1 md:border-r-0 md:border-l-2 border-fourth p-2'>
+                        <div className='border-r-1 md:border-r-0 md:border-l-2 border-secondary p-2'>
                             <h1 className='text font-bold'>1</h1>
                             <p className='text-3'>Shared Planet</p>
                         </div>
 
-                        <div className='md:border-l-2 border-fourth p-2'>
+                        <div className='md:border-l-2 border-secondary p-2'>
                             <h1 className='text font-bold'>92%</h1>
                             <p className='text-3'>reusable packing</p>
                         </div>
@@ -135,7 +139,7 @@ const About = () => {
 
             {/* ------------ Our Blog ------------ */}
 
-            <div className='grid grid-cols-1 mt-5 p-5 justify-items-start md:grid-cols-2 items-center md:justify-items-center md:mt-20'>
+            <div className='grid grid-cols-1 mt-5 p-5 justify-items-start md:grid-cols-2 items-center md:justify-items-center md:mt-10'>
                 <div className='txt-primary text-secondary '>
                     <p className='uppercase text-3'>Our Blog</p>
                     <h1 className='text-[30px] md:text-5xl  '>The way we work.</h1>
@@ -144,7 +148,10 @@ const About = () => {
                     <Buttonsec />
                 </div>
             </div>
-            <Productcard2 />
+
+            <Link to='/shop'>
+                <Productcard2 />
+            </Link>
 
 
         </>

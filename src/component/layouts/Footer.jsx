@@ -16,15 +16,18 @@ const Footer = () => {
       <div className='md: w-full bg-secondary'>
 
         {/* Footer Grid */}
-        <ul className='color-third grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-10 py-10 md:px-10'>
+        <ul className='color-third grid  md:grid-cols-5  md:gap-10 py-5 md:px-10'>
+
 
           {/* Logo */}
-          <li className='text-3 pt-5'>
+          <li className='text-3 md:pt-5'>
             <img src={logo} className='h-auto w-40 object-cover' alt='Leelaraj' />
           </li>
 
+          
+
           {/* Quick Link */}
-          <li className='left-line'>
+          <li className='left-line p-5'>
             <p className='footer-heading txt-primary'>Quick Link</p>
 
             <div className='txt-secondary nav space-y-0.5'>
@@ -45,13 +48,13 @@ const Footer = () => {
           </li>
 
           {/* Ingredients */}
-          <li className='left-line'>
+          <li className='left-line p-5'>
             <p className='footer-heading txt-primary'>Ingredients</p>
 
             <div className='txt-secondary nav space-y-0.5'>
               {ingredient.map((item) => (
                 <p key={item}>
-                  <Link to='/shop' className="flex w-full items-center hover:text-fourth hover:transition-all hover:scale-98"
+                  <Link to='/shop' className="flex  md:w-full items-center hover:text-fourth hover:transition-all hover:scale-98"
                     state={{ ingredient: item }}>
                     {item}
                     <GoChevronRight className='ml-auto' />
@@ -63,14 +66,14 @@ const Footer = () => {
           </li>
 
           {/* Multiple Ingredients */}
-          <li className='left-line'>
+          <li className='left-line p-5'>
             <p className='footer-heading txt-primary'>Products</p>
 
             <Homecategory mobileOnly={true} />
           </li>
 
           {/* Skin Type */}
-          <li className='left-line'>
+          <li className='left-line p-5'>
             <p className='footer-heading txt-primary'>Skin Type</p>
 
             <div className='txt-secondary nav '>
@@ -90,8 +93,8 @@ const Footer = () => {
         </ul>
 
         {/* Copyright Links */}
-        <div className='border-t border-white text-white py-3'>
-          <ul className='flex justify-center gap-5'>
+        <div className='border-t border-white text-3 text-white py-3'>
+          <ul className='flex justify-center md:gap-5'>
             <li>Privacy Policy |</li>
             <li>Term & Condition |</li>
             <li>Shipping Policy |</li>
