@@ -20,9 +20,9 @@ const Categorycard = ({ image, name, variant = "home" }) => {
 
             {/* FOR MOBILE - HOME */}
             {variant === "home" && (
-                <div className='md:hidden flex flex-col items-center'>
+                <div className='md:hidden  flex flex-col p-3 items-center'>
                     <img
-                        className='h-30 rounded-lg transition-all hover:border-fourth hover:scale-105'
+                        className='h-35 w-50 object-cover rounded-lg transition-all hover:border-fourth hover:scale-105'
                         src={image}
                         alt={name}
                     />
@@ -34,11 +34,11 @@ const Categorycard = ({ image, name, variant = "home" }) => {
             {variant === "footer" && (
                 <div className='grid  items-center'>
                     <img
-                        className='h-20 w-25  md:h-auto md:w-12 object-cover mt-2 rounded-lg transition-all hover:border-fourth hover:scale-105'
+                        className='h-30 md:h-15 md:w-50 w-full  object-cover  rounded-lg transition-all hover:border-fourth hover:scale-105'
                         src={image}
                         alt={name}
                     />
-                    {/* <span className='text-3 mt-2'>{name}</span> */}
+                    <span className='text-3 text-center mt-2'>{name}</span>
                 </div>
             )}
         </>

@@ -6,7 +6,7 @@ const { stats } = homePage
 const Homestats = ({ image }) => {
     return (
         <div>
-            <div className='relative w-full h-90 object-cover bg-fixed ' style={{ backgroundImage: `url(${abthero})` }}>
+            <div className='relative w-auto h-100 object-left-bottom  md:object-cover bg-fixed ' style={{ backgroundImage: `url(${abthero})` }}>
                 <div className='absolute inset-0 bg-secondary/85  p-10 md:p-20 md:flex gap-30  text-third items-center '>
                     <div className='txt-primary'>
                         <p className='uppercase text-3 text-fourth'>{stats.label}</p>
