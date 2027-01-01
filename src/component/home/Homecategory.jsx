@@ -8,7 +8,7 @@ const Homecategory = ({ mobileOnly = false }) => {
 
     return (
         <div>
-
+            <h1 className='px-4 mt-5 text-secondary md:text-center md:hidden text-[22px] txt-primary'>Ingredients</h1>
             {!mobileOnly && (
                 <div className="hidden mt-2 md:mt-0 md:grid p-2 grid-cols-5 justify-end shadow-md">
                     {category.map(item => (
@@ -24,7 +24,7 @@ const Homecategory = ({ mobileOnly = false }) => {
                 </div>
             )}
 
-            <div className={`${mobileOnly ? 'grid' : 'grid md:hidden'} mt-2 grid-cols-2 gap-5 gap-y-3`}>
+            <div className={`${mobileOnly ? 'grid' : 'grid md:hidden'}  grid-cols-2 `}>
                 {category.slice(1, 5).map(item => (
                     <Link
                         key={item.id}

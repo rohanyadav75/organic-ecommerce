@@ -8,6 +8,7 @@ import Footer from '../component/layouts/Footer';
 import Homestats from '../component/home/Homestats';
 import HomeCTA from '../component/home/HomeCTA';
 import Homeemail from '../component/home/Homeemail';
+import HomeGrid from '../component/home/Homegrid';
 
 const Home = ({ wishlist = [], toggleWishlist = () => {} }) => {
 
@@ -23,6 +24,7 @@ const Home = ({ wishlist = [], toggleWishlist = () => {} }) => {
   return (
     <>
       <Homehero />
+      <HomeGrid/>
       <Homecategory />
       <Homeshop wishlist={wishlist} toggleWishlist={toggleWishlist} />
       <Homeabout />

@@ -61,7 +61,7 @@ const Footer = () => {
             </div>
           </li>
 
-          <li className='md:hidden !p-3'>
+          <li className='md:hidden !p-2'>
             <Accordion expanded={expanded === ''}
               onChange={() =>
                 setExpanded(expanded === '' ? null : '')
@@ -118,7 +118,7 @@ const Footer = () => {
           </li>
 
           {/* Accordian for mobile */}
-          <li className='md:hidden !p-3'>
+          <li className='md:hidden !p-2'>
             <Accordion expanded={expanded === 'ingredient'}
               onChange={() =>
                 setExpanded(expanded === 'ingredient' ? null : 'ingredient')
@@ -159,7 +159,7 @@ const Footer = () => {
           </li>
 
           {/* Accordian for mobile */}
-          <li className='md:hidden !p-3'>
+          <li className='md:hidden !p-2'>
             <Accordion expanded={expanded === 'products'}
               onChange={() =>
                 setExpanded(expanded === 'products' ? null : 'products')
@@ -203,7 +203,7 @@ const Footer = () => {
           </li>
 
           {/* Accordian for mobile */}
-          <li className='md:hidden !p-3'>
+          <li className='md:hidden !p-2'>
             <Accordion expanded={expanded === 'skin'}
               onChange={() =>
                 setExpanded(expanded === 'skin' ? null : 'skin')
