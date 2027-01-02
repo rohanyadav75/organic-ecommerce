@@ -3,6 +3,7 @@ import { cta } from '../../assest/images/img'
 import Button from '../common/Button'
 import homePage from '../../data/Home/data'
 import Ripple from './Ripple'
+import FoldText from './Foldtext'
 
 const { contact } = homePage
 
@@ -38,9 +39,29 @@ const HomeCTA = () => {
             {/* CTA Content */}
             <div className="relative z-10 p-5 flex items-center h-full">
                 <div className="txt-primary space-y-2">
-                    <h1 className="font-bold text-[24px] md:text-5xl md:mt-5 leading-tight text-third">
+                    {/* <h1 className="font-bold text-[24px] md:text-5xl md:mt-5 leading-tight text-third">
                         {contact.title}
-                    </h1>
+                    </h1> */}
+                    <FoldText className='!text-white !txt-primary'
+                        text={contact.title}
+                        foldStyle="flip"
+                        splitBy="char"
+                        hinge="top"
+                        trigger="loop"
+                        foldAngle={90}
+                        duration={1.1}
+                        stagger={0.05}
+                        staggerFrom="center"
+                        ease="expo.out"
+                        loopDelay={1.6}
+                        hoverRefold
+                        refoldRadius={150}
+                        refoldAngle={60}
+                        perspective={500}
+                        creaseShading={0.8}
+                        fontSize={50}
+                        fontWeight={800}
+                    />
 
                     <Button />
                 </div>

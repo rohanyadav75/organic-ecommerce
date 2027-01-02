@@ -4,6 +4,7 @@ import Button from '../common/Button'
 import homePage from '../../data/Home/data'; // adjust path if different
 import { organic } from '../../assest/videos/video'
 import { motion } from "motion/react";
+import FoldText from './Foldtext';
 
 
 const { hero } = homePage;
@@ -23,10 +24,45 @@ const Homehero = () => {
         ></video>
 
         <div className='absolute p-5 items-center inset-0 bg-[rgba(22,67,51,0.85)] grid md:justify-start content-center md:gap-5 md:px-20'>
-          <p className='md:mt-0 mt-10 txt-secondary text-3 color-third uppercase tracking-[0.10em]'>{hero.eyebrow}</p>
-          <motion.h1 initial={{}} animate={{}} transition={{}} className='hidden leading-none md:block reltive txt-primary text-6xl color-third md:leading-none'>
+          {/* <p className='md:mt-0 mt-10 txt-secondary text-3 color-third uppercase tracking-[0.10em]'>{hero.eyebrow}</p> */}
+          <FoldText
+            className="!text-white"
+            text={hero.eyebrow}
+            fontSize={12}
+            fontWeight={300}
+            trigger="loop"
+
+          />
+          <FoldText className='!text-white !txt-primary'
+            text={
+              <>
+                Simple soaps inspired by{' '}<br />
+                <span className="text-fourth">
+                  everyday nature.
+                </span>
+              </>
+            }
+            foldStyle="blinds"
+            splitBy="char"
+            hinge="top"
+            trigger="loop"
+            foldAngle={75}
+            duration={1.5}
+            stagger={0.05}
+            staggerFrom="center"
+            ease="expo.out"
+            loopDelay={1.6}
+            hoverRefold
+            refoldRadius={150}
+            refoldAngle={60}
+            perspective={500}
+            creaseShading={0.8}
+            fontSize={50}
+            fontWeight={800}
+          />
+          {/* <motion.h1 initial={{}} animate={{}} transition={{}} className='hidden leading-none md:block reltive txt-primary text-6xl color-third md:leading-none'>
             Simple soaps inspired <br /> by everyday  <span className='color-fourth'>nature.</span>
-          </motion.h1>
+          </motion.h1> */}
 
 
           {/* Only view in mobile */}

@@ -16,11 +16,11 @@ const items = [
 
 const HomeGrid = () => {
     return (
-        <section className="relative w-full h-[150px] overflow-hidden bg-fourth">
+        <section className="relative w-full h-[150px] overflow-hidden bg-third">
 
             {/* SideRays Background */}
-            <div className="absolute inset-0 z-0 bg-fourth">
-                <SideRays
+            <div className="absolute inset-0 z-0 ">
+                {/* <SideRays
                     height="150px"
                     backgroundColor="var(--color-third)"
                     rayColor1="var(--color-fourth)"
@@ -42,7 +42,7 @@ const HomeGrid = () => {
                     intro
                     lightMode={false}
                     opacity={0.8}
-                />
+                /> */}
             </div>
 
             {/* GridMotion Foreground */}

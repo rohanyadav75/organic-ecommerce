@@ -49,12 +49,12 @@ const Homeabout = () => {
             </div>
 
             {/* About content */}
-            <div  className="relative z-10 md:space-y-5 content-center text-secondary mt-5 md:content-none">
+            <div className="relative z-10 md:space-y-5 content-center text-secondary mt-5 md:content-none">
                 <p data-crosshair-target className="capitalize text-3 txt-primary  ">
                     {about.label}
                 </p>
 
-                <h1 data-crosshair-target className="text-[30px] font-bold p-0 txt-primary">
+                <h1 data-crosshair-target className="text-[30px] font-bold p-0 txt-primary ">
                     {about.heading}
                 </h1>
 
@@ -73,13 +73,13 @@ const Homeabout = () => {
                         className="flex items-center flex-wrap gap-x-3 border-b pb-4 border-[rgba(22,67,51,0.12)] space-y-4 mt-4 first:mt-0"
                     >
                         <p className="font-bold text-3">{item.number}</p>
-                        <h1 className="text-2 font-bold">{item.title}</h1>
+                        <h1 className="text-2 font-bold ">{item.title}</h1>
                         <p className="text-3">{item.text}</p>
                     </div>
                 ))}
             </div>
 
-        </div>
+        </div >
     );
 };
 
